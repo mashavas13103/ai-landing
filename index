@@ -1,0 +1,169 @@
+> Mariia:
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ИИ, который работает в поле — <ваше имя></title>
+  <meta name="description" content="AI-generalist с 10+ годами опыта внедрения ИИ в производстве, HSE, CV, GenAI и RPA. Снижаем риски, увеличиваем эффективность.">
+  <meta property="og:title" content="ИИ, который работает в поле — <ваше имя>">
+  <meta property="og:description" content="AI-generalist с 10+ годами опыта внедрения ИИ в производстве, HSE, CV, GenAI и RPA. Снижаем риски, увеличиваем эффективность.">
+  <meta property="og:type" content="website">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+      background: #fff;
+      color: #333;
+    }
+    h1, h2, h3 {
+      font-family: 'Inter', sans-serif;
+      margin-bottom: 0.5em;
+    }
+    .section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+      animation: fadein 1s ease-in;
+    }
+    header {
+      background: #2E8BFD;
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .cta-btn {
+      background: #fff;
+      color: #2E8BFD;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .icons {
+      display: flex;
+      gap: 40px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    .icon-card {
+      text-align: center;
+      font-size: 1.1em;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      border: 1px solid #eee;
+      padding: 20px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+    .card:hover {
+      border-color: #2E8BFD;
+    }
+    .case {
+      margin-bottom: 30px;
+    }
+    .testimonial {
+      font-style: italic;
+      margin-bottom: 15px;
+    }
+    footer {
+      background: #f5f5f5;
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 0.9em;
+    }
+    @keyframes fadein {
+      from { opacity: 0; transform: translateY(10px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    input, textarea {
+      width: 100%;
+      margin-bottom: 15px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ИИ, который работает в поле</h1>
+  <p>Внедряю искусственный интеллект там, где он приносит реальную пользу</p>
+  <a href="#consult" class="cta-btn">Записаться на консультацию</a>
+</header>
+
+<section class="section">
+  <h2>Обо мне</h2>
+  <p>Меня зовут <ваше имя>, я AI-generalist с более чем 10-летним опытом в сфере искусственного интеллекта. Реализовал проекты от R&D до промышленного внедрения ИИ в корпоративной и государственной среде.</p>
+  <p>Мои ключевые компетенции — работа с LLM, компьютерное зрение, MLOps и цифровизация охраны труда. Строю решения, которые сокращают риски и увеличивают эффективность.</p>
+  <p>Сотрудничаю с HSE-директорами, CTO, HR-лидерами и стартапами, чтобы находить точки роста и внедрять ИИ как драйвер трансформации.</p>
+  <div class="icons">
+    <div class="icon-card">🧠<br>10+ лет опыта</div>
+    <div class="icon-card">🚀<br>50+ проектов</div>
+    <div class="icon-card">📉<br>20 % ↓ рисков</div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Как я помогаю</h2>
+  <div class="cards">
+    <div class="card">// edit here<br>📚 Внедрение LLM/GenAI</div>
+    <div class="card">// edit here<br>🔍 Компьютерное зрение & IoT</div>
+    <div class="card">// edit here<br>🦺 Цифровизация охраны труда</div>
+    <div class="card">// edit here<br>🔁 RPA и процесс-майнинг</div>
+    <div class="card">// edit here<br>👥 Обучение команд</div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Кейсы</h2>
+  <div class="case"><strong>Проблема:</strong> Высокий уровень травматизма<br><strong>Решение:</strong> AI-платформа мониторинга HSE<br><strong>Результат:</strong> -20 % инцидентов за год</div>
+
+> Mariia:
+<div class="case"><strong>Проблема:</strong> Брак продукции<br><strong>Решение:</strong> CV-система контроля качества<br><strong>Результат:</strong> -35 % браковки</div>
+  <div class="case"><strong>Проблема:</strong> Перегруз call-центра<br><strong>Решение:</strong> Чат-бот на GPT-подобной модели<br><strong>Результат:</strong> -50 % обращений</div>
+</section>
+
+<section class="section">
+  <h2>Отзывы</h2>
+  <p class="testimonial">«<ваше имя> помог нам понять, как использовать ИИ на производстве — результат превзошёл ожидания!»</p>
+  <p class="testimonial">«Очень понятный и прагматичный подход к внедрению. Видно, что <ваше имя> разбирается в теме глубоко»</p>
+</section>
+
+<section class="section" id="consult">
+  <h2>Записаться на консультацию</h2>
+  <form>
+    <input type="text" placeholder="Имя">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Ваш запрос"></textarea>
+    <button type="submit" class="cta-btn">Отправить</button>
+  </form>
+</section>
+
+<section class="section">
+  <h2>FAQ</h2>
+  <ul>
+    <li><strong>Сколько стоит?</strong> Отвечаю после первичного запроса</li>
+    <li><strong>Сроки?</strong> От недели до квартала — зависит от задачи</li>
+    <li><strong>Как обрабатываются данные?</strong> В рамках NDA и ISO-стандартов</li>
+    <li><strong>Насколько безопасны решения?</strong> Используются best practices в ИБ</li>
+    <li><strong>Есть ли ROI?</strong> Отчёт о возврате инвестиций — в каждом проекте</li>
+  </ul>
+</section>
+
+<footer>
+  <p>Контакты: <email> | Telegram: <@handle> | LinkedIn: <url></p>
+  <p>© <ваше имя>, AI-generalist</p>
+  <p><a href="#">Политика конфиденциальности</a></p>
+</footer>
+
+</body>
+</html>
